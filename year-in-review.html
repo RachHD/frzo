@@ -331,6 +331,96 @@
     .app-caption { text-align: center; }
     .app-caption strong { display: block; font-size: 17px; }
     .app-caption span { display: block; margin-top: 5px; color: var(--dim); font-size: 11px; }
+    .merry-ui {
+      width: min(100%, 340px);
+      aspect-ratio: 9 / 16.5;
+      justify-self: center;
+      border: 8px solid #171a18;
+      border-radius: 36px;
+      padding: 28px 20px 20px;
+      background: #f5efdf;
+      color: #173c2a;
+      box-shadow: 0 34px 110px rgba(0,0,0,.65);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .merry-status {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #637568;
+      font: 500 9px/1 var(--mono);
+      letter-spacing: .05em;
+    }
+    .merry-title {
+      margin-top: 34px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 30px;
+      line-height: 1;
+      letter-spacing: -.04em;
+    }
+    .merry-budget {
+      margin-top: 22px;
+      padding: 18px;
+      border-radius: 16px;
+      color: #f8f3e7;
+      background: #173c2a;
+    }
+    .merry-budget span { display: block; opacity: .7; font-size: 9px; text-transform: uppercase; letter-spacing: .12em; }
+    .merry-budget strong { display: block; margin-top: 7px; font-size: 27px; letter-spacing: -.04em; }
+    .merry-list { display: grid; gap: 9px; margin-top: 14px; }
+    .merry-row {
+      display: grid;
+      grid-template-columns: 31px 1fr auto;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+      border: 1px solid #dcd3bd;
+      border-radius: 12px;
+      background: rgba(255,255,255,.5);
+      font-size: 10px;
+    }
+    .merry-gift {
+      width: 31px;
+      height: 31px;
+      display: grid;
+      place-items: center;
+      border-radius: 9px;
+      color: #173c2a;
+      background: #dfc56e;
+      font-size: 15px;
+    }
+    .merry-row small { display: block; margin-top: 2px; color: #768178; font-size: 8px; }
+    .merry-price { font-weight: 700; }
+    .merry-tabs {
+      display: flex;
+      justify-content: space-between;
+      margin-top: auto;
+      padding-top: 14px;
+      border-top: 1px solid #dcd3bd;
+      color: #778178;
+      font-size: 7px;
+      text-align: center;
+    }
+    .merry-tabs b { color: #173c2a; font-weight: 700; }
+    .review-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 22px;
+      padding: 8px 11px;
+      border: 1px solid rgba(131,216,255,.35);
+      color: var(--sky);
+      font: 500 10px/1 var(--mono);
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+    .review-badge::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--sky); box-shadow: 0 0 12px var(--sky); }
+    .merry-slide h2 { font-size: clamp(34px, 4.2vw, 61px); line-height: .98; }
+    .merry-slide .lead { font-size: clamp(16px, 1.55vw, 22px); }
+    .merry-slide .proof-list { margin-top: 20px; }
+    .merry-slide .proof { padding: 11px 0; font-size: 14px; }
     .proof-list { display: grid; gap: 0; margin-top: 34px; border-top: 1px solid var(--line); }
     .proof {
       display: grid;
@@ -625,6 +715,12 @@
       .slide { padding-top: 30px; padding-bottom: 30px; }
       .topline { padding-bottom: 10px; }
       .receipt-ui, .phone { max-height: 54vh; width: auto; }
+      .merry-ui { width: 250px; padding: 22px 16px 16px; }
+      .merry-title { margin-top: 22px; font-size: 25px; }
+      .merry-budget { margin-top: 15px; padding: 13px; }
+      .merry-budget strong { font-size: 23px; }
+      .merry-list { gap: 6px; margin-top: 9px; }
+      .merry-row { padding: 7px; }
       .proof-list { margin-top: 20px; }
       .proof { padding: 10px 0; }
     }
@@ -697,7 +793,7 @@
       <div class="body">
         <div class="stats">
           <article class="stat"><strong class="acid">300+</strong><span>hours of 3D printing, maintenance, and material learning</span></article>
-          <article class="stat"><strong>01</strong><span>app built and launched</span></article>
+          <article class="stat"><strong>02</strong><span>apps built into real, testable products</span></article>
           <article class="stat"><strong>01</strong><span>AI agent living on a repurposed Samsung phone</span></article>
           <article class="stat"><strong>∞</strong><span>connections across software, objects, spaces, and behavior</span></article>
         </div>
@@ -778,14 +874,14 @@
       <footer class="footer"><span class="mark">FRZO<span class="dot">.</span></span><span>OpenClaw · Samsung · WhatsApp · Ubuntu</span></footer>
     </section>
 
-    <section class="slide" data-title="The app I launched">
+    <section class="slide" data-title="FRZO Receipt Tracker">
       <header class="topline">
-        <span class="kicker">Project 03 · Shipped product</span>
+        <span class="kicker">Project 03 · Working beta</span>
         <span class="chapter">07 / Build</span>
       </header>
       <div class="body product-shell">
         <div>
-          <h2>From idea to <span class="acid">launched app.</span></h2>
+          <h2>From idea to <span class="acid">working beta.</span></h2>
           <p class="lead" style="margin-top:24px">FRZO Receipt Tracker turns a photo into structured receipt data and saves it to the user’s own Google Drive.</p>
           <div class="proof-list">
             <div class="proof"><i>✓</i><span>AI-powered receipt extraction</span></div>
@@ -805,10 +901,40 @@
       <footer class="footer"><span class="mark">FRZO<span class="dot">.</span></span><span>Working product · Not a mockup</span></footer>
     </section>
 
+    <section class="slide merry-slide" data-title="Merry & Main">
+      <header class="topline">
+        <span class="kicker">Project 04 · Native product</span>
+        <span class="chapter">08 / Build</span>
+      </header>
+      <div class="body product-shell">
+        <div>
+          <div class="review-badge">Resubmitted · Awaiting App Store review</div>
+          <h2>A private holiday command center for the person carrying the <span class="acid">mental load.</span></h2>
+          <p class="lead" style="margin-top:22px">Merry &amp; Main is a Flutter app for iPhone and iPad that answers what to buy, who it is for, how much, and when.</p>
+          <div class="proof-list">
+            <div class="proof"><i>01</i><span>Private by design: no account, ads, analytics, tracking, cloud, or AI</span></div>
+            <div class="proof"><i>02</i><span>People, gifts, events, household budget, local backup, PIN + biometrics</span></div>
+            <div class="proof"><i>03</i><span>Free download · $6.99 one-time paid unlock · no subscription</span></div>
+          </div>
+        </div>
+        <div class="merry-ui" aria-label="Merry and Main interface illustration">
+          <div class="merry-status"><span>9:41</span><span>MERRY &amp; MAIN</span></div>
+          <div class="merry-title">Good morning,<br>holiday maker.</div>
+          <div class="merry-budget"><span>Household budget remaining</span><strong>$684.20</strong></div>
+          <div class="merry-list">
+            <div class="merry-row"><div class="merry-gift">🎁</div><div><b>Wooden train set</b><small>Purchased · For Leo</small></div><div class="merry-price">$42</div></div>
+            <div class="merry-row"><div class="merry-gift">✦</div><div><b>Workshop idea</b><small>No person yet</small></div><div class="merry-price">—</div></div>
+          </div>
+          <div class="merry-tabs"><span>Home</span><span>Workshop</span><b>Caroler’s<br>List</b><span>Events</span><span>Budget</span></div>
+        </div>
+      </div>
+      <footer class="footer"><span class="mark">FRZO<span class="dot">.</span></span><span>Flutter · iPhone + iPad · Local-first privacy</span></footer>
+    </section>
+
     <section class="slide" data-title="300+ hours of making">
       <header class="topline">
-        <span class="kicker">Project 04 · Physical prototyping</span>
-        <span class="chapter">08 / Build</span>
+        <span class="kicker">Project 05 · Physical prototyping</span>
+        <span class="chapter">09 / Build</span>
       </header>
       <div class="body">
         <h2>300+ hours taught me that making is also <span class="acid">maintenance.</span></h2>
@@ -833,7 +959,7 @@
     <section class="slide" data-title="The convergence">
       <header class="topline">
         <span class="kicker">What the projects revealed</span>
-        <span class="chapter">09 / Convergence</span>
+        <span class="chapter">10 / Convergence</span>
       </header>
       <div class="body">
         <h2>These were not separate hobbies.</h2>
@@ -851,7 +977,7 @@
     <section class="slide" data-title="The Friction Zero ethos">
       <header class="topline">
         <span class="kicker">The company thesis</span>
-        <span class="chapter">10 / FRZO</span>
+        <span class="chapter">11 / FRZO</span>
       </header>
       <div class="body">
         <p class="ethos"><span class="strike">More tech.</span><br><span class="acid">Less friction.</span></p>
@@ -863,7 +989,7 @@
     <section class="slide" data-title="Business model canvas">
       <header class="topline">
         <span class="kicker">Business model canvas · v0.1</span>
-        <span class="chapter">11 / Hypotheses</span>
+        <span class="chapter">12 / Hypotheses</span>
       </header>
       <div class="body">
         <h2 style="font-size:clamp(34px,4.5vw,66px)">A testable business, not a fixed story.</h2>
@@ -883,7 +1009,7 @@
     <section class="slide" data-title="Three tangible customer settings">
       <header class="topline">
         <span class="kicker">From broad thesis to concrete settings</span>
-        <span class="chapter">12 / Opportunity</span>
+        <span class="chapter">13 / Opportunity</span>
       </header>
       <div class="body">
         <h2>Start where friction has a <span class="acid">visible cost.</span></h2>
@@ -908,7 +1034,7 @@
     <section class="slide" data-title="Next build sequence">
       <header class="topline">
         <span class="kicker">The next experiments</span>
-        <span class="chapter">13 / Roadmap</span>
+        <span class="chapter">14 / Roadmap</span>
       </header>
       <div class="body">
         <h2>Move from components to one <span class="acid">measurable pilot.</span></h2>
@@ -925,7 +1051,7 @@
     <section class="slide" data-title="What funding unlocks">
       <header class="topline">
         <span class="kicker">The funding case</span>
-        <span class="chapter">14 / Ask</span>
+        <span class="chapter">15 / Ask</span>
       </header>
       <div class="body ask">
         <div class="ask-amount"><small>Funding request</small>Pilot<br>capital.</div>
@@ -945,7 +1071,7 @@
     <section class="slide" data-title="Built to make the next step real">
       <header class="topline">
         <span class="kicker">The year ahead</span>
-        <span class="chapter">15 / Close</span>
+        <span class="chapter">16 / Close</span>
       </header>
       <div class="body final-grid">
         <h2>I didn’t wait to be funded to <span class="acid">begin.</span></h2>
@@ -962,7 +1088,7 @@
     <button class="control" id="prev" aria-label="Previous slide" title="Previous">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 18l-6-6 6-6"/></svg>
     </button>
-    <span class="counter" id="counter">01 / 15</span>
+    <span class="counter" id="counter">01 / 16</span>
     <button class="control" id="next" aria-label="Next slide" title="Next">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18l6-6-6-6"/></svg>
     </button>
